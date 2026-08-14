@@ -12,7 +12,7 @@ An AI chatbot that speaks as me.
 |---|---|
 | `app.py` | Streamlit UI, session state, Groq API calls |
 | `profile.py` | My personal data + system prompt |
-| `.streamlit/secrets.toml` | API key (never push this) |
+| `.streamlit/secrets.toml` | API key |
 
 ---
 
