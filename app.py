@@ -105,7 +105,7 @@ if "messages" not in st.session_state:
         "Hey! I'm Vineet — an AI/ML engineer finishing my B.Tech at GGSIPU this year. "
         "I've done 6 research internships (including work at Virginia Tech, IIT BHU, IIT Delhi, and a Dubai-based AI startup) "
         "and I've published two peer-reviewed papers. "
-        "Ask me anything — about my projects, skills, why I want to join HealthKart, or what I'd actually build here."
+        "Ask me anything — about my projects, skills, experience, etc."
     )
     st.session_state.messages = [
         {"role": "assistant", "content": opening}
@@ -151,9 +151,6 @@ with st.sidebar:
     st.markdown("### 📄 Publications")
     for pub in PUBLICATIONS:
         st.markdown(f"- {pub['title']}  \n  *{pub['venue']}*")
-
-    st.markdown("---")
-    st.markdown("*HealthKart Future AI Founders Application*")
 
 
 # ─── Main chat area ───────────────────────────────────────────────────────────
